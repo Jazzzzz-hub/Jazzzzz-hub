@@ -8,7 +8,7 @@
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;C%2FC%2B%2B+%7C+Python+%7C+PHP+%7C+Laravel;IRC+Protocols+%26+Network+Programming;Open-Source+Contributor;Code.+Debug.+Learn.+Contribute.+Repeat.)
 
-![Profile Views](https://komarev.com/ghpvc/?username=Jazzzzz-hub&color=0e75b6&style=flat)
+![Profile Views](https://github-profile-analytics.jazzzzz.workers.dev/api/live/Jazzzzz-hub?label=Profile%20Views&color=238636&style=flat)
 
 </div>
 
