@@ -146,13 +146,20 @@ projects and contribute to the open-source community.
 ## 🤝 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-Jazzzzz--hub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jazzzzz-hub)
+[![DALnet](https://img.shields.io/badge/IRC-DALnet-00599C?style=for-the-badge)](https://www.dal.net/)
 [![GitHub Profile Analytics](https://img.shields.io/badge/GitHub_Profile_Analytics-Live_Demo-238636?style=for-the-badge)](https://github-profile-analytics.jazzzzz.workers.dev/dashboard)
 
-- **Developer nickname:** Jazzzzz
+- **Developer Nickname:** Jazzzzz
+- **IRC Network:** [DALnet](https://www.dal.net/)
+- **IRC Nickname:** Jazzzzz
 - **Location:** Pakistan
 - **Projects:** [Explore my public repositories](https://github.com/Jazzzzz-hub?tab=repositories)
 
-Feedback, bug reports and constructive technical discussions are welcome through the relevant GitHub repositories.
+Feel free to connect with me on DALnet IRC for friendly
+conversations, software development and technical discussions.
+
+Feedback, bug reports, suggestions and open-source contributions
+are always welcome through the relevant GitHub repositories.
 
 ---
 
