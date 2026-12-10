@@ -135,7 +135,7 @@ My contribution work is independent. Proposed upstream changes are subject to th
 
 <div align="center">
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Jazzzzz-hub&theme=github-dark&hide_border=true)](https://github.com/Jazzzzz-hub)
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Jazzzzz-hub&theme=github-dark&hide_border=true&area=true)](https://github.com/Jazzzzz-hub)
 
 </div>
 
