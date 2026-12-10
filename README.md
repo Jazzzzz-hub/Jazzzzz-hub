@@ -1,14 +1,13 @@
-
 <div align="center">
 
 # Hi there, I'm Jazzzzz 👋
 
-### Full-Stack Developer | Open-Source Contributor
-### Systems, Networking & Software Development
+### Independent Software Developer | Full-Stack Developer | Open-Source Contributor
+### Systems Programming • Networking • Cloud Computing
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;C%2FC%2B%2B+%7C+Python+%7C+PHP+%7C+Laravel;IRC+Protocols+%26+Network+Programming;Open-Source+Contributor;Code.+Debug.+Learn.+Contribute.+Repeat.)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;C%2FC%2B%2B+%7C+Python+%7C+PHP+%7C+Laravel;Systems+%26+Network+Programming;Cloudflare+Workers+%26+Serverless+Development;Code.+Debug.+Learn.+Contribute.+Repeat.)](https://github.com/Jazzzzz-hub)
 
-![Profile Views](https://github-profile-analytics.jazzzzz.workers.dev/api/live/Jazzzzz-hub?label=Profile%20Views&color=238636&style=flat)
+[![Profile Views](https://github-profile-analytics.jazzzzz.workers.dev/api/live/Jazzzzz-hub?label=Profile%20Views&color=238636&style=flat)](https://github.com/Jazzzzz-hub/github-profile-analytics)
 
 </div>
 
@@ -16,21 +15,48 @@
 
 ## 👨‍💻 About Me
 
-I'm an independent developer from Pakistan with a passion
-for software engineering, network programming, automation
-and open-source development.
+I'm an independent software developer from Pakistan with a passion for full-stack development, systems programming, network protocols, automation and open-source software.
 
-I enjoy exploring how systems work behind the scenes,
-solving complex technical problems and building practical,
-reliable software solutions.
+I enjoy understanding how technology works behind the scenes, investigating complex technical problems and building practical, reliable and maintainable software solutions.
 
-- 🔭 Working on personal and open-source projects.
-- 🌐 Contributing to IRC-related development and documentation.
-- 💻 Interested in backend development and system programming.
-- ⚙️ Exploring automation, APIs and database architecture.
-- 🐧 Working with Linux and Windows environments.
+- 🔭 Building independent software, developer tools and open-source projects.
+- 🚀 Creator and maintainer of **GitHub Profile Analytics**.
+- 💻 Interested in backend engineering, systems programming and software architecture.
+- ☁️ Exploring cloud-native applications and serverless development.
+- ⚙️ Working with REST APIs, automation and database architecture.
+- 🔐 Interested in application security, authentication and performance optimisation.
+- 🌐 Independently exploring IRC protocols and network programming.
+- 🐧 Working across Linux and Windows environments.
 - 📚 Always learning, experimenting and improving.
 - ☕ Powered by curiosity, patience and occasional coffee.
+
+---
+
+## 🚀 Featured Project
+
+### [GitHub Profile Analytics](https://github.com/Jazzzzz-hub/github-profile-analytics)
+
+[![Release](https://img.shields.io/github/v/release/Jazzzzz-hub/github-profile-analytics?color=238636)](https://github.com/Jazzzzz-hub/github-profile-analytics/releases/latest)
+[![Regression tests](https://github.com/Jazzzzz-hub/github-profile-analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/Jazzzzz-hub/github-profile-analytics/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/Jazzzzz-hub/github-profile-analytics/blob/main/LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/Jazzzzz-hub/github-profile-analytics?style=flat)](https://github.com/Jazzzzz-hub/github-profile-analytics/stargazers)
+
+A lightweight, privacy-conscious, open-source and self-hosted GitHub profile view counter and analytics dashboard powered by Cloudflare Workers and D1. Designed for developers who want custom SVG profile view badges and control over their own analytics infrastructure.
+
+**Key features:**
+
+- Transactional request counting with configurable cooldown and total counting modes.
+- Customisable SVG badges for GitHub profile READMEs.
+- Historical analytics, daily activity charts and CSV export.
+- Authenticated administration, profile management and audit logs.
+- Session management, temporary login lockout and API request-budget protection.
+- Database integrity monitoring and automated regression testing.
+
+**Technology stack:** JavaScript, Cloudflare Workers, Cloudflare D1, SQLite, REST APIs and GitHub Actions.
+
+[Source code](https://github.com/Jazzzzz-hub/github-profile-analytics) • [Live analytics dashboard](https://github-profile-analytics.jazzzzz.workers.dev/dashboard) • [Latest release](https://github.com/Jazzzzz-hub/github-profile-analytics/releases/latest) • [Report an issue](https://github.com/Jazzzzz-hub/github-profile-analytics/issues)
+
+*Counts represent recorded requests, not unique visitors. GitHub image caching may affect counting accuracy.*
 
 ---
 
@@ -39,7 +65,7 @@ reliable software solutions.
 ### Programming Languages
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -51,7 +77,16 @@ reliable software solutions.
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge)
+![JSON](https://img.shields.io/badge/JSON-555555?style=for-the-badge&logo=json&logoColor=white)
+
+### Cloud, Infrastructure & DevOps
+
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Cloudflare D1](https://img.shields.io/badge/Cloudflare_D1-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ### Operating Systems & Development Tools
 
@@ -60,54 +95,39 @@ reliable software solutions.
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-24292F?style=for-the-badge&logo=markdown&logoColor=white)
 
 ---
 
-## 🚀 Areas of Interest
+## 🎯 Areas of Interest
 
-- Full-Stack Web Development
-- Backend Engineering & REST APIs
-- System & Network Programming
-- Internet Relay Chat (IRC) Protocols
-- IRC Daemon Development
-- Database Design & Management
-- Software Debugging & Regression Testing
-- Automation & Scripting
-- Technical Documentation & Localisation
+- Full-stack web development and backend engineering
+- Systems and network programming
+- Internet Relay Chat (IRC) protocols and daemon development
+- Cloud computing and serverless architecture
+- REST API design and database architecture
+- Application security and authentication
+- Software debugging, regression testing and performance optimisation
+- Automation, scripting and CI/CD
+- Technical documentation and localisation
 
 ---
 
-## 🌐 Open-Source Contributions
+## 🌐 Independent Open-Source Contributions
 
-### Bahamut IRC Daemon
+I enjoy exploring existing open-source software, investigating technical problems, proposing improvements and sharing development ideas with the community.
 
-[My Bahamut Repository](https://github.com/Jazzzzz-hub/bahamut) |
-[Official DALnet Bahamut](https://github.com/DALnet/bahamut)
+### Systems & Networking Experiments
 
-Contributing to and experimenting with Bahamut, the IRC
-daemon used by the DALnet IRC network.
+My independent work with IRC-related software includes protocol behaviour, server-to-server connection diagnostics, user privacy, WHOIS behaviour, bug investigations, multi-server testing and Linux compilation.
 
-Areas of contribution and development:
+[My Bahamut fork and experiments](https://github.com/Jazzzzz-hub/bahamut) • [Public repositories](https://github.com/Jazzzzz-hub?tab=repositories)
 
-- IRC protocol functionality and enhancements.
-- Server-to-server connection diagnostics.
-- User privacy and WHOIS behaviour.
-- Code maintenance and bug investigations.
-- Multi-server testing and regression analysis.
-- Linux compilation and deployment.
+### Technical Documentation & Localisation
 
-### DALnet Documentation
+I also explore technical documentation, Urdu translations, IRC services guides and improvements to user-facing technical resources.
 
-Contributing to technical documentation and localisation
-within the DALnet community.
-
-- Urdu documentation and translations.
-- IRC services documentation.
-- User commands and technical guides.
-- Documentation maintenance and improvements.
-
-[DALnet Website](https://www.dal.net/) |
-[DALnet Documentation](https://docs.dal.net/)
+My contribution work is independent. Proposed upstream changes are subject to the respective project's review and acceptance; links to external projects do not imply official affiliation or endorsement.
 
 ---
 
@@ -123,12 +143,14 @@ within the DALnet community.
 
 ## 🤝 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-Jazzzzz--hub-181717?style=for-the-badge&logo=github)](https://github.com/Jazzzzz-hub)
-[![DALnet](https://img.shields.io/badge/IRC-DALnet-00599C?style=for-the-badge)](https://www.dal.net/)
+[![GitHub](https://img.shields.io/badge/GitHub-Jazzzzz--hub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jazzzzz-hub)
+[![GitHub Profile Analytics](https://img.shields.io/badge/GitHub_Profile_Analytics-Live_Demo-238636?style=for-the-badge)](https://github-profile-analytics.jazzzzz.workers.dev/dashboard)
 
-- **IRC Network:** DALnet
-- **Nickname:** Jazzzzz
+- **Developer nickname:** Jazzzzz
 - **Location:** Pakistan
+- **Projects:** [Explore my public repositories](https://github.com/Jazzzzz-hub?tab=repositories)
+
+Feedback, bug reports and constructive technical discussions are welcome through the relevant GitHub repositories.
 
 ---
 
@@ -136,8 +158,7 @@ within the DALnet community.
 
 ### 💭 Development Philosophy
 
-*Good code solves problems. Great code makes life easier
-for those who come after us.*
+*Good code solves problems. Great code makes life easier for those who come after us.*
 
 **Stay curious. Keep learning. Give back to the community.**
 
