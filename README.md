@@ -131,13 +131,15 @@ My contribution work is independent. Proposed upstream changes are subject to th
 
 ---
 
-## 📊 GitHub Activity
+## 📊 GitHub Activity & Contributions
 
-<div align="center">
+I actively explore software development, maintain independent
+projects and contribute to the open-source community.
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Jazzzzz-hub&theme=github-dark&hide_border=true&area=true)](https://github.com/Jazzzzz-hub)
-
-</div>
+- [Public Repositories](https://github.com/Jazzzzz-hub?tab=repositories)
+- [Pull Requests & Contributions](https://github.com/pulls?q=is%3Apr+author%3AJazzzzz-hub)
+- [GitHub Contribution Activity](https://github.com/Jazzzzz-hub#contribution-activity)
+- [GitHub Profile Analytics Releases](https://github.com/Jazzzzz-hub/github-profile-analytics/releases)
 
 ---
 
